@@ -110,7 +110,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | **iOS (iPhone & iPad)** | v2.6.0 rolling out globally (174 regions; Mainland China ICP filing in review) | [ultrajournal.app](https://ultrajournal.app/index_en.html) |
 | **Web / Official Site** | Live (English & Simplified Chinese) | [EN](https://ultrajournal.app/index_en.html) · [中文](https://ultrajournal.app/index.html) |
-| **Android** | In active development (parity with iOS 2.6.0) | Stay tuned via Issues / X |
+| **Android** | **v2.6.0 Direct Signed APK** (75 MB · 100% compatible with iOS ZIP backups) | [Direct APK](https://ultrajournal.app/downloads/UltraJournal-2.6.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/latest) |
 
 ---
 
