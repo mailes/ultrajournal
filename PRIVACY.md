@@ -31,7 +31,7 @@ Sealed Time Capsules are protected by **6-point local spoiler isolation** until 
 - Sync is **off by default** and completely optional.
 - When enabled, data syncs directly through **your own Apple iCloud** or **your own WebDAV server** — never through an intermediary UltraJournal server.
 
-## 5. Minimal Network Requests
+## 5. Minimal Network Requests on iOS
 
 UltraJournal makes **zero** network requests during normal writing, voice recording, or AI processing. Network access is only used when you explicitly trigger:
 - Downloading the open-weight local AI / speech model files onto your device (one-time download).
@@ -40,6 +40,10 @@ UltraJournal makes **zero** network requests during normal writing, voice record
 - In-App Purchase verification via Apple StoreKit.
 
 ---
+
+## Android direct-install updates and usage counts
+
+The Android direct-install app checks the website for new versions. Usage counts are optional and off by default. When enabled under Settings → About, the app sends the foreground-open event type and the Android release version. The aggregate counters contain no device identifiers or diary data. The website counts requests through its APK download links by version.
 
 ## Questions or Security Reports
 

@@ -110,7 +110,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | **iOS（iPhone / iPad）** | v2.6.0 正在向全球 174 个国家/地区推送（中国大陆 App 备案审核中，通过后第一时间恢复上架） | [ultrajournal.app](https://ultrajournal.app/index.html) |
 | **官方网站** | 已上线（支持简体中文 / English） | [中文官网](https://ultrajournal.app/index.html) · [English](https://ultrajournal.app/index_en.html) |
-| **Android** | **v2.6.0 官方直装 APK 已发布**（75 MB · 与 iOS ZIP 备份 100% 互通） | [官网直链下载](https://ultrajournal.app/downloads/UltraJournal-2.6.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/latest) |
+| **Android** | **v2.6.1 官方直装 APK 已发布**（76 MB · 与 iOS ZIP 备份 100% 互通） | [官网直链下载](https://api.ultrajournal.app/api/v1/downloads/android/UltraJournal-2.6.1-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/latest) |
 
 ---
 
