@@ -5,7 +5,7 @@
 <h1 align="center">超级日记 · UltraJournal</h1>
 
 <p align="center">
-  <strong>一款安静、私密、100% 离线运行的 iOS 端侧 AI 日记 — 本地语音转写 + 本地大模型，数据永不离开你的手机。</strong>
+  <strong>一款安静、私密、100% 离线运行的 iOS &amp; Android 端侧 AI 日记 — 本地语音转写 + 本地大模型，数据永不离开你的手机。</strong>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://ultrajournal.app/index_en.html"><img src="https://img.shields.io/badge/English_Site-ultrajournal.app-4a4a4a?style=flat-square" alt="English Website" /></a>
   <img src="https://img.shields.io/badge/iOS-17.6+-007AFF?style=flat-square&logo=apple&logoColor=white" alt="iOS 17.6+" />
   <img src="https://img.shields.io/badge/AI-100%25_端侧离线-2E7D32?style=flat-square" alt="100% 端侧离线" />
-  <img src="https://img.shields.io/badge/最新版本-v2.6.0-D97706?style=flat-square" alt="v2.6.0" />
+  <img src="https://img.shields.io/badge/最新版本-v2.7.0-D97706?style=flat-square" alt="v2.7.0" />
   <a href="https://x.com/workskilltools"><img src="https://img.shields.io/badge/X-@workskilltools-000000?style=flat-square&logo=x&logoColor=white" alt="X @workskilltools" /></a>
 </p>
 
@@ -67,6 +67,20 @@
 - **有温度的纸感与微交互**：纸质主题配色、有机形态火漆封印，以及从灵动岛生长出来的 120fps 纯 SwiftUI `Canvas` 物理动效。
 
 ---
+
+## v2.7.0 核心亮点
+
+- **零摩擦捕获体系（iOS）**：新增**灵动岛 Live Activity 实时语音记录**（紧凑态呼吸点+计时器、展开态 16 柱实时波形与可交互「暂停/完成」按钮）、控制中心 / 锁屏 / Action Button 一键直达语音舞台与今日碎片追加、Siri「每日仪式」快捷指令自动化，以及**「选图成篇」照片日记**（一次选 1–9 张照片自动读取 EXIF 拍摄时间、GPS 地点与天气摘要一键成篇）。
+- **端侧 AI 2.0（iOS & Android）**：
+  - **100% 离线 AI《每周来信》**：回忆主页顶部暖纸信封卡片，端侧本地生成本周主旋律、回信正文、高光瞬间与下周轻提醒（严格屏蔽未拆封时间胶囊，支持规则降级、永久存档与 3x 暖纸长图导出）。
+  - **BYOM 本地 `.gguf` 自由模型 & 实时推理仪表盘**：双端支持导入任意兼容 `llama.cpp` 的本地 `.gguf` 模型（iOS 内置 22% 物理内存 Jetsam 保护与 `n_ctx = 2048` 限幅），设置页实时展示 **tok/s 生成速度**、**TTFT 首字延迟**、**峰值内存（MB）** 与 **`0 B Uploaded`** 离线验证。
+  - **离线「人物 & 主题」脉络**：端侧提取高频标签、地点与实体胶囊，点击即可按时间线回看相关日记切片。
+- **桌面仪式感与隐私安全分享（iOS & Android）**：
+  - **GitHub 风格「年度记录热力图」桌面小组件**：iOS `WidgetKit`（支持主题强调色 / 心情色温切换）与 Android `Glance` 同步落地，支持中号 16 周与大号全年 52 周，适配浅色、暖米纸与暗黑桌面。
+  - **隐私安全「金句摘录分享卡」**：从日记中点选 1–3 句，自由切换暖米纸 / 简约白 / 午夜墨底纹，独立开关日期、地点与落款水印，不泄露私密正文即可优雅分享。
+- **双端零云端直连与自由排版**：
+  - **iOS ↔ Android 局域网扫码增量互传**：同一 Wi-Fi / 热点下一次性 6 位配对码 + 二维码直连，按 Entry UUID + 更新时间双向增量同步文字与图片语音，全程零公网服务器。
+  - **回忆页自定义排版 & Android 列表视觉对齐**：双端支持自由排序或隐藏回忆页各模块，Android 时间线补齐日记本彩色胶囊与语音角标，内置写作模板全面适配中英双语。
 
 ## v2.6.0 核心亮点
 

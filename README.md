@@ -5,7 +5,7 @@
 <h1 align="center">UltraJournal (超级日记)</h1>
 
 <p align="center">
-  <strong>A calm, private, 100% offline AI diary for iOS — powered by on-device speech recognition and local LLM.</strong>
+  <strong>A calm, private, 100% offline AI diary for iOS &amp; Android — powered by on-device speech recognition and local LLM.</strong>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://ultrajournal.app/index.html"><img src="https://img.shields.io/badge/中文官网-ultrajournal.app-4a4a4a?style=flat-square" alt="Chinese Website" /></a>
   <img src="https://img.shields.io/badge/iOS-17.6+-007AFF?style=flat-square&logo=apple&logoColor=white" alt="iOS 17.6+" />
   <img src="https://img.shields.io/badge/AI-100%25_On--Device_Offline-2E7D32?style=flat-square" alt="100% Offline AI" />
-  <img src="https://img.shields.io/badge/Latest-v2.6.0-D97706?style=flat-square" alt="Latest v2.6.0" />
+  <img src="https://img.shields.io/badge/Latest-v2.7.0-D97706?style=flat-square" alt="Latest v2.7.0" />
   <a href="https://x.com/workskilltools"><img src="https://img.shields.io/badge/X-@workskilltools-000000?style=flat-square&logo=x&logoColor=white" alt="X @workskilltools" /></a>
 </p>
 
@@ -67,6 +67,20 @@ Most AI journaling apps send your most personal thoughts to cloud APIs. **UltraJ
 - **Tactile craft, not another generic wrapper** — Paper-inspired themes, handcrafted wax seals, and 120fps Dynamic Island pull-to-trigger micro-interactions built with pure SwiftUI `Canvas`.
 
 ---
+
+## Highlights in v2.7.0
+
+- **Zero-Friction Capture (iOS)**: Live Activity real-time voice recording on Dynamic Island & Lock Screen (live timer, 16-bar waveform, interactive Pause/Finish buttons), Control Center / Action Button / Lock Screen 1-tap launchers (`ultrajournal://voice` & `ultrajournal://quick-append`), Siri `OpenDailyRitualIntent` for nightly automations, and **Photo Journal** (select 1–9 photos → auto-extract EXIF shoot date, GPS location & weather into an instant draft).
+- **On-Device AI 2.0 (iOS & Android)**:
+  - **100% Offline AI Weekly Letter**: Sunday envelope card at the top of Memories generating a gentle reflection letter on-device (strictly excluding sealed time capsules, with rule-based fallback, permanent archive, and 3x warm-paper image export).
+  - **BYOM (Bring Your Own `.gguf` Model) & Live Telemetry Card**: Import any compatible `.gguf` model on iOS & Android (with automatic 22% RAM Jetsam protection capping `n_ctx = 2048`), and inspect real-time **tok/s**, **TTFT**, **Peak RAM**, and **`0 B Uploaded`** offline verification in Settings.
+  - **Offline People & Topics Life Graph**: On-device entity & topic capsules in Memories to revisit related journal slices by timeline.
+- **Desktop Ritual & Privacy-Safe Sharing (iOS & Android)**:
+  - **GitHub-Style Year Heatmap Widget**: Medium (16 weeks) & Large (52 weeks) widgets for iOS `WidgetKit` (Theme Accent & Mood Temperature modes) and Android `Glance`, adapting to light, warm paper, and dark mode.
+  - **Privacy-Safe Quote Share Card**: Pick 1–3 sentences from any entry, choose Warm Paper / Minimal White / Midnight Ink, toggle date, location, or watermark, and share without exposing private prose.
+- **Cross-Platform Ecosystem & Customization**:
+  - **iOS ↔ Android Zero-Cloud LAN Sync**: Two-way incremental sync over local Wi-Fi/hotspot with one-time 6-digit pairing codes & QR codes — zero cloud servers.
+  - **Customizable Memories Layout**: Reorder or hide any Memories section on both iOS and Android, plus iOS-aligned rich metadata capsules on Android Timeline cards and full bilingual built-in templates.
 
 ## Highlights in v2.6.0
 

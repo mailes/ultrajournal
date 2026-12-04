@@ -4,6 +4,25 @@ All notable releases of **UltraJournal (超级日记)** are documented here.
 
 ---
 
+## [2.7.0] — Live Activity, Year Heatmap Widgets, On-Device AI 2.0 & Zero-Cloud LAN Sync
+
+### Added
+- **Live Activity Voice Recording & System Entry Points (iOS)**: Dynamic Island & Lock Screen Live Activity during voice recording (live timer, 16-bar waveform, interactive Pause/Resume & Finish `LiveActivityIntent` controls, immediate dismissal on stop), iOS 18 Control Center / Action Button widgets (`ultrajournal://voice`, `ultrajournal://quick-append`), Lock Screen Voice Widget, and Siri `OpenDailyRitualIntent`.
+- **GitHub-Style Year Heatmap Desktop Widgets (iOS & Android)**: Medium (16 weeks) and Large (52 weeks) widgets built with `WidgetKit` (Theme Accent & Mood Temperature modes) and Jetpack `Glance`, adapting to Light, Warm Paper, and Dark themes while strictly counting sealed time capsules as content-free dots.
+- **100% Offline AI Weekly Letter (iOS & Android)**: Envelope card at the top of Memories generating an on-device weekly reflection (strictly excluding sealed/unopened time capsules, capped at 2,048 tokens, with offline rule fallback, permanent archive, and 3x warm-paper poster export on iOS).
+- **BYOM Local `.gguf` Import & Live Inference Telemetry Card (iOS & Android)**: Import any compatible `.gguf` model on iOS with automatic 22% RAM Jetsam risk warning (`n_ctx = 2048` cap), plus a live Model Telemetry Card displaying **tok/s**, **TTFT**, **Peak RAM**, and **`0 B Uploaded`** offline verification on both platforms.
+- **Photo Journal (iOS)**: Pick 1–9 photos to auto-extract EXIF capture date, reverse-geocoded GPS location, and weather summary into a ready-to-save entry with optional voice note.
+- **Privacy-Safe Quote Share Card (iOS & Android)**: Select 1–3 sentences from any entry, pick Warm Paper / Minimal White / Midnight Ink, toggle date, location (off by default), and watermark, and share cleanly.
+- **Offline People & Topics Life Graph (iOS)**: On-device entity & topic capsules in Memories (strictly excluding sealed time capsules) to browse related entries chronologically.
+- **iOS ↔ Android Zero-Cloud LAN Peer Sync**: Bidirectional incremental sync over local Wi-Fi/hotspot using one-time 6-digit pairing codes and QR codes (`ultrajournal-sync://`), syncing entries, media, stickers, and time capsule state with zero cloud servers.
+- **Customizable Memories Layout (iOS & Android)**: Reorder or hide any Memories module on both iOS and Android, with one-tap reset to default.
+
+### Improved
+- Android Timeline cards aligned with iOS rich metadata density (colored journal capsules, tinted voice duration badges, adaptive `FlowRow` layout).
+- Full bilingual (`zh-Hans` & `en`) localization across all 2.7.0 screens, widgets, Live Activity, and built-in writing templates on both platforms.
+
+---
+
 ## [2.6.0] — Voice Stage, Dynamic Island Pull Actions & Time Capsule
 
 ### Added
