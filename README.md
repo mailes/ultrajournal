@@ -127,9 +127,10 @@ flowchart LR
 
 | Platform | Status | Link |
 | :--- | :--- | :--- |
-| **iOS (iPhone & iPad)** | v2.6.0 rolling out globally (174 regions; Mainland China ICP filing in review) | [ultrajournal.app](https://ultrajournal.app/index_en.html) |
+| **iOS (iPhone & iPad)** | App Store Live (Universal Purchase with macOS) | [App Store](https://apps.apple.com/app/id6743664478) · [ultrajournal.app](https://ultrajournal.app/index_en.html) |
+| **macOS (Native)** | **v2.8.0 Live on Mac App Store** (Universal Purchase) | [Mac App Store](https://apps.apple.com/app/id6743664478) |
+| **Android** | **v2.8.0 Direct Signed APK** (76 MB · Annual Story Cards, Warm-Paper PDF, iPhone/Mac LAN sync) | [Direct APK](https://api.ultrajournal.app/api/v1/downloads/android/UltraJournal-2.8.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/tag/v2.8.0-android) |
 | **Web / Official Site** | Live (English & Simplified Chinese) | [EN](https://ultrajournal.app/index_en.html) · [中文](https://ultrajournal.app/index.html) |
-| **Android** | **v2.7.0 Direct Signed APK** (76 MB · iOS ↔ Android zero-cloud LAN sync & ZIP backups) | [Direct APK](https://api.ultrajournal.app/api/v1/downloads/android/UltraJournal-2.7.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/latest) |
 
 ---
 

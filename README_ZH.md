@@ -127,9 +127,10 @@ flowchart LR
 
 | 平台 | 当前状态 | 链接 |
 | :--- | :--- | :--- |
-| **iOS（iPhone / iPad）** | v2.6.0 正在向全球 174 个国家/地区推送（中国大陆 App 备案审核中，通过后第一时间恢复上架） | [ultrajournal.app](https://ultrajournal.app/index.html) |
+| **iOS（iPhone / iPad）** | App Store 已上线（支持 Universal Purchase 三端通用） | [App Store](https://apps.apple.com/cn/app/id6743664478) · [ultrajournal.app](https://ultrajournal.app/index.html) |
+| **macOS 原生版** | **v2.8.0 已上线 Mac App Store**（Universal Purchase） | [Mac App Store](https://apps.apple.com/cn/app/id6743664478) |
+| **Android** | **v2.8.0 官方直装 APK 已发布**（76 MB · 年度回忆故事卡、暖米纸 PDF、iPhone / Mac 局域网 6 位码互传） | [官网直链下载](https://api.ultrajournal.app/api/v1/downloads/android/UltraJournal-2.8.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/tag/v2.8.0-android) |
 | **官方网站** | 已上线（支持简体中文 / English） | [中文官网](https://ultrajournal.app/index.html) · [English](https://ultrajournal.app/index_en.html) |
-| **Android** | **v2.7.0 官方直装 APK 已发布**（76 MB · 支持 iOS ↔ Android 局域网互传与 ZIP 备份互通） | [官网直链下载](https://api.ultrajournal.app/api/v1/downloads/android/UltraJournal-2.7.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/latest) |
 
 ---
 
