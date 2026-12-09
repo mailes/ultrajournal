@@ -5,15 +5,15 @@
 <h1 align="center">超级日记 · UltraJournal</h1>
 
 <p align="center">
-  <strong>一款安静、私密、100% 离线运行的 iOS &amp; Android 端侧 AI 日记 — 本地语音转写 + 本地大模型，数据永不离开你的手机。</strong>
+  <strong>一款安静、私密、100% 离线运行的 iOS、macOS &amp; Android 端侧 AI 日记 — 本地语音转写 + 本地大模型，数据永不离开你的设备。</strong>
 </p>
 
 <p align="center">
   <a href="https://ultrajournal.app/index.html"><img src="https://img.shields.io/badge/官方网站-ultrajournal.app-1a1a1a?style=flat-square&logo=safari&logoColor=white" alt="中文官网" /></a>
   <a href="https://ultrajournal.app/index_en.html"><img src="https://img.shields.io/badge/English_Site-ultrajournal.app-4a4a4a?style=flat-square" alt="English Website" /></a>
-  <img src="https://img.shields.io/badge/iOS-17.6+-007AFF?style=flat-square&logo=apple&logoColor=white" alt="iOS 17.6+" />
+  <a href="https://apps.apple.com/cn/app/id6743664478"><img src="https://img.shields.io/badge/iOS_%26_macOS-Universal_Purchase-007AFF?style=flat-square&logo=apple&logoColor=white" alt="iOS & macOS 通用购买" /></a>
+  <img src="https://img.shields.io/badge/macOS-v2.8.0_已上线-111111?style=flat-square&logo=apple&logoColor=white" alt="macOS v2.8.0 已上线" />
   <img src="https://img.shields.io/badge/AI-100%25_端侧离线-2E7D32?style=flat-square" alt="100% 端侧离线" />
-  <img src="https://img.shields.io/badge/最新版本-v2.7.0-D97706?style=flat-square" alt="v2.7.0" />
   <a href="https://x.com/workskilltools"><img src="https://img.shields.io/badge/X-@workskilltools-000000?style=flat-square&logo=x&logoColor=white" alt="X @workskilltools" /></a>
 </p>
 
@@ -67,6 +67,11 @@
 - **有温度的纸感与微交互**：纸质主题配色、有机形态火漆封印，以及从灵动岛生长出来的 120fps 纯 SwiftUI `Canvas` 物理动效。
 
 ---
+
+## v2.8.0 核心亮点（macOS 原生版已上线 · Universal Purchase 三端通用）
+
+- **macOS 2.8.0 原生版上架 Mac App Store**（[前往 App Store 下载](https://apps.apple.com/cn/app/id6743664478)）：三栏原生 SwiftUI + AppKit 书卷写作工作台、专注模式（`⌘⇧F`）、菜单栏速记、Touch ID 私密日记本锁、年度热力图桌面小组件、SenseVoice 离线语音转写、Mac 大内存本地 Qwen3.5 BYOM（4B/8B/14B `.gguf`）与精致暖米纸 A4 PDF 导出。
+- **Universal Purchase 三端通用买断**：一次买断同时拥有 iPhone、iPad 与 Mac 原生版（已购 iOS 永久版自动解锁 Mac），支持 iCloud 私有云（`CKSyncEngine`）、局域网 6 位码零云端互传与 Apple Handoff 跨设备接力。
 
 ## v2.7.0 核心亮点
 

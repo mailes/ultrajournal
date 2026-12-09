@@ -5,15 +5,15 @@
 <h1 align="center">UltraJournal (超级日记)</h1>
 
 <p align="center">
-  <strong>A calm, private, 100% offline AI diary for iOS &amp; Android — powered by on-device speech recognition and local LLM.</strong>
+  <strong>A calm, private, 100% offline AI diary for iOS, macOS &amp; Android — powered by on-device speech recognition and local LLM.</strong>
 </p>
 
 <p align="center">
   <a href="https://ultrajournal.app/index_en.html"><img src="https://img.shields.io/badge/Website-ultrajournal.app-1a1a1a?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a>
   <a href="https://ultrajournal.app/index.html"><img src="https://img.shields.io/badge/中文官网-ultrajournal.app-4a4a4a?style=flat-square" alt="Chinese Website" /></a>
-  <img src="https://img.shields.io/badge/iOS-17.6+-007AFF?style=flat-square&logo=apple&logoColor=white" alt="iOS 17.6+" />
+  <a href="https://apps.apple.com/app/id6743664478"><img src="https://img.shields.io/badge/iOS_%26_macOS-Universal_Purchase-007AFF?style=flat-square&logo=apple&logoColor=white" alt="iOS & macOS Universal Purchase" /></a>
+  <img src="https://img.shields.io/badge/macOS-v2.8.0_Live-111111?style=flat-square&logo=apple&logoColor=white" alt="macOS v2.8.0 Live" />
   <img src="https://img.shields.io/badge/AI-100%25_On--Device_Offline-2E7D32?style=flat-square" alt="100% Offline AI" />
-  <img src="https://img.shields.io/badge/Latest-v2.7.0-D97706?style=flat-square" alt="Latest v2.7.0" />
   <a href="https://x.com/workskilltools"><img src="https://img.shields.io/badge/X-@workskilltools-000000?style=flat-square&logo=x&logoColor=white" alt="X @workskilltools" /></a>
 </p>
 
@@ -67,6 +67,11 @@ Most AI journaling apps send your most personal thoughts to cloud APIs. **UltraJ
 - **Tactile craft, not another generic wrapper** — Paper-inspired themes, handcrafted wax seals, and 120fps Dynamic Island pull-to-trigger micro-interactions built with pure SwiftUI `Canvas`.
 
 ---
+
+## Highlights in v2.8.0 (macOS Native Edition Live · Universal Purchase)
+
+- **Native macOS 2.8.0 on Mac App Store** ([Download on App Store](https://apps.apple.com/app/id6743664478)): Built natively in SwiftUI & AppKit with a three-column workspace, Focus Mode (`⌘⇧F`), rich-text/Markdown/Magazine editorial layouts, Menu Bar Quick Capture, Touch ID private journal lock, Year Heatmap widget, SenseVoice offline voice transcription, large-RAM local Qwen3.5 BYOM (`4B/8B/14B .gguf`), and warm-paper A4 PDF export.
+- **Universal Purchase (iPhone · iPad · Mac)**: One-time Lifetime Pro automatically unlocks iPhone, iPad, and Mac — seamlessly synced via private iCloud (`CKSyncEngine`) or zero-cloud 6-digit LAN sync, with Apple Handoff continuity.
 
 ## Highlights in v2.7.0
 
