@@ -129,7 +129,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | **iOS（iPhone / iPad）** | App Store 已上线（支持 Universal Purchase 三端通用） | [App Store](https://apps.apple.com/cn/app/id6743664478) · [ultrajournal.app](https://ultrajournal.app/index.html) |
 | **macOS 原生版** | **v2.8.0 已上线 Mac App Store**（Universal Purchase） | [Mac App Store](https://apps.apple.com/cn/app/id6743664478) |
-| **Android** | **v2.9.0 官方直装 APK 已发布**（76 MB · 本地语义检索「问日记」、人物记忆档案、年度回忆故事卡、iPhone / Mac 局域网 6 位码互传） | [官网直链下载](https://api.ultrajournal.app/api/v1/downloads/android/UltraJournal-2.9.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/tag/v2.9.0-android) |
+| **Android** | **v2.9.0 官方直装 APK 已发布**（76 MB · 本地语义检索「问日记」、人物记忆档案、年度回忆故事卡、iPhone / Mac 局域网 6 位码互传） | [官网直链下载](https://ultrajournal.app/downloads/UltraJournal-2.9.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/tag/v2.9.0-android) |
 | **官方网站** | 已上线（支持简体中文 / English） | [中文官网](https://ultrajournal.app/index.html) · [English](https://ultrajournal.app/index_en.html) |
 
 ---
