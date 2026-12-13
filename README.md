@@ -129,7 +129,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | **iOS (iPhone & iPad)** | App Store Live (Universal Purchase with macOS) | [App Store](https://apps.apple.com/app/id6743664478) · [ultrajournal.app](https://ultrajournal.app/index_en.html) |
 | **macOS (Native)** | **v2.8.0 Live on Mac App Store** (Universal Purchase) | [Mac App Store](https://apps.apple.com/app/id6743664478) |
-| **Android** | **v2.8.0 Direct Signed APK** (76 MB · Annual Story Cards, Warm-Paper PDF, iPhone/Mac LAN sync) | [Direct APK](https://api.ultrajournal.app/api/v1/downloads/android/UltraJournal-2.8.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/tag/v2.8.0-android) |
+| **Android** | **v2.9.0 Direct Signed APK** (76 MB · On-Device Semantic Ask Journal, People Memory Archive, Annual Story Cards, iPhone/Mac LAN sync) | [Direct APK](https://api.ultrajournal.app/api/v1/downloads/android/UltraJournal-2.9.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/tag/v2.9.0-android) |
 | **Web / Official Site** | Live (English & Simplified Chinese) | [EN](https://ultrajournal.app/index_en.html) · [中文](https://ultrajournal.app/index.html) |
 
 ---
