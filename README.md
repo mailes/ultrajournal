@@ -12,7 +12,7 @@
   <a href="https://ultrajournal.app/index_en.html"><img src="https://img.shields.io/badge/Website-ultrajournal.app-1a1a1a?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a>
   <a href="https://ultrajournal.app/index.html"><img src="https://img.shields.io/badge/中文官网-ultrajournal.app-4a4a4a?style=flat-square" alt="Chinese Website" /></a>
   <a href="https://apps.apple.com/app/id6743664478"><img src="https://img.shields.io/badge/iOS_%26_macOS-Universal_Purchase-007AFF?style=flat-square&logo=apple&logoColor=white" alt="iOS & macOS Universal Purchase" /></a>
-  <img src="https://img.shields.io/badge/macOS-v2.8.0_Live-111111?style=flat-square&logo=apple&logoColor=white" alt="macOS v2.8.0 Live" />
+  <img src="https://img.shields.io/badge/macOS-v2.9.0_Live-111111?style=flat-square&logo=apple&logoColor=white" alt="macOS v2.9.0 Live" />
   <img src="https://img.shields.io/badge/AI-100%25_On--Device_Offline-2E7D32?style=flat-square" alt="100% Offline AI" />
   <a href="https://x.com/workskilltools"><img src="https://img.shields.io/badge/X-@workskilltools-000000?style=flat-square&logo=x&logoColor=white" alt="X @workskilltools" /></a>
 </p>
@@ -128,7 +128,7 @@ flowchart LR
 | Platform | Status | Link |
 | :--- | :--- | :--- |
 | **iOS (iPhone & iPad)** | App Store Live (Universal Purchase with macOS) | [App Store](https://apps.apple.com/app/id6743664478) · [ultrajournal.app](https://ultrajournal.app/index_en.html) |
-| **macOS (Native)** | **v2.8.0 Live on Mac App Store** (Universal Purchase) | [Mac App Store](https://apps.apple.com/app/id6743664478) |
+| **macOS (Native)** | **v2.9.0 Live on Mac App Store** (Universal Purchase) | [Mac App Store](https://apps.apple.com/app/id6743664478) |
 | **Android** | **v2.9.0 Direct Signed APK** (76 MB · On-Device Semantic Ask Journal, People Memory Archive, Annual Story Cards, iPhone/Mac LAN sync) | [Direct APK](https://ultrajournal.app/downloads/UltraJournal-2.9.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/tag/v2.9.0-android) |
 | **Web / Official Site** | Live (English & Simplified Chinese) | [EN](https://ultrajournal.app/index_en.html) · [中文](https://ultrajournal.app/index.html) |
 

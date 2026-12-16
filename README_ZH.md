@@ -12,7 +12,7 @@
   <a href="https://ultrajournal.app/index.html"><img src="https://img.shields.io/badge/官方网站-ultrajournal.app-1a1a1a?style=flat-square&logo=safari&logoColor=white" alt="中文官网" /></a>
   <a href="https://ultrajournal.app/index_en.html"><img src="https://img.shields.io/badge/English_Site-ultrajournal.app-4a4a4a?style=flat-square" alt="English Website" /></a>
   <a href="https://apps.apple.com/cn/app/id6743664478"><img src="https://img.shields.io/badge/iOS_%26_macOS-Universal_Purchase-007AFF?style=flat-square&logo=apple&logoColor=white" alt="iOS & macOS 通用购买" /></a>
-  <img src="https://img.shields.io/badge/macOS-v2.8.0_已上线-111111?style=flat-square&logo=apple&logoColor=white" alt="macOS v2.8.0 已上线" />
+  <img src="https://img.shields.io/badge/macOS-v2.9.0_已上线-111111?style=flat-square&logo=apple&logoColor=white" alt="macOS v2.9.0 已上线" />
   <img src="https://img.shields.io/badge/AI-100%25_端侧离线-2E7D32?style=flat-square" alt="100% 端侧离线" />
   <a href="https://x.com/workskilltools"><img src="https://img.shields.io/badge/X-@workskilltools-000000?style=flat-square&logo=x&logoColor=white" alt="X @workskilltools" /></a>
 </p>
@@ -128,7 +128,7 @@ flowchart LR
 | 平台 | 当前状态 | 链接 |
 | :--- | :--- | :--- |
 | **iOS（iPhone / iPad）** | App Store 已上线（支持 Universal Purchase 三端通用） | [App Store](https://apps.apple.com/cn/app/id6743664478) · [ultrajournal.app](https://ultrajournal.app/index.html) |
-| **macOS 原生版** | **v2.8.0 已上线 Mac App Store**（Universal Purchase） | [Mac App Store](https://apps.apple.com/cn/app/id6743664478) |
+| **macOS 原生版** | **v2.9.0 已上线 Mac App Store**（Universal Purchase） | [Mac App Store](https://apps.apple.com/cn/app/id6743664478) |
 | **Android** | **v2.9.0 官方直装 APK 已发布**（76 MB · 本地语义检索「问日记」、人物记忆档案、年度回忆故事卡、iPhone / Mac 局域网 6 位码互传） | [官网直链下载](https://ultrajournal.app/downloads/UltraJournal-2.9.0-cn-release.apk) · [GitHub Releases](https://github.com/mailes/ultrajournal/releases/tag/v2.9.0-android) |
 | **官方网站** | 已上线（支持简体中文 / English） | [中文官网](https://ultrajournal.app/index.html) · [English](https://ultrajournal.app/index_en.html) |
 
