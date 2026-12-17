@@ -4,6 +4,16 @@ All notable releases of **UltraJournal (超级日记)** are documented here.
 
 ---
 
+## [3.0.0] — Retro `● REC` Video Diary, Life Book & Offline Chat-to-Diary (Android Live)
+
+### Added
+- **Retro `● REC` Video Diary Stage**: 4 vintage viewfinder templates (`DV 1999` & `Clean Native` free; `16mm Film` & `Desk Log` Pro), 5-minute clip limit, 3-second countdown, pause/resume, front/back switch, flash, SenseVoice offline speech-to-text transcription, one-tap Video Time Capsule sealing, and LAN video sync.
+- **Life Book (人生之书)**: Compile years, journals, and memories into a book with zero-spoiler privacy shielding (strictly excluding locked private journals, hidden journals, and sealed time capsules), non-destructive book revisions, immersive reader, customizable Memories banner visibility, and print-ready PDF & EPUB 3.0 export (Pro).
+- **Offline Daily Chat-to-Diary ("聊聊今天")**: 2–3 turn 100% offline conversational check-in that drafts a structured diary entry automatically.
+- **Free Send via Email**: Share any diary entry with images and video attachments directly through your mail app from the entry detail menu.
+
+---
+
 ## [2.7.0] — Live Activity, Year Heatmap Widgets, On-Device AI 2.0 & Zero-Cloud LAN Sync
 
 ### Added
